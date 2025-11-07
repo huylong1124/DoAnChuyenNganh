@@ -1,0 +1,13 @@
+    TOTAL = 0 | isBuyNow = false | CART = []
+TOTAL = 0 | isBuyNow = false | CART = []
+TOTAL = 0 | isBuyNow = false | CART = []
+POST DATA | isBuyNow=true | CART=[{"id":1,"num":4,"size":"S","price":25000,"sugar_level":"25%","ice_level":"25%"}]
+AFTER INSERT | TOTAL=100000 | orderId=258
+POST DATA | isBuyNow=true | CART=[{"id":10,"num":1,"size":"S","price":29000,"sugar_level":"25%","ice_level":"50%"}]
+AFTER INSERT | TOTAL=29000 | orderId=259
+POST DATA | isBuyNow=false | CART=[{"id":"4","size":"S","num":1,"price":25000,"sugar_level":"0%","ice_level":"0%"}]
+AFTER INSERT | TOTAL=25000 | orderId=260
+POST DATA | isBuyNow=true | CART=[{"id":44,"num":1,"size":"S","price":32000,"sugar_level":"0%","ice_level":"0%"}]
+AFTER INSERT | TOTAL=32000 | orderId=261
+POST DATA | isBuyNow=false | CART=[{"id":"10","size":"S","num":1,"price":29000,"sugar_level":"0%","ice_level":"0%"},{"id":"12","size":"S","num":1,"price":32000,"sugar_level":"50%","ice_level":"25%"}]
+AFTER INSERT | TOTAL=61000 | orderId=262
